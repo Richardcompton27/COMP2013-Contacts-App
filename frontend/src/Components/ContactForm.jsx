@@ -10,6 +10,7 @@ export default function ContactForm({
 }) {
   return (
     <div>
+      <h1>Weclome </h1>
       <form onSubmit={handleOnSubmit}>
         <label htmlFor="name">Name: </label>
         <input

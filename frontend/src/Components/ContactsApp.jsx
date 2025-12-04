@@ -139,6 +139,7 @@ export default function ContactsApp() {
         handleOnDelete={handleOnDelete}
         handleOnEdit={handleOnEdit}
       />
+      
     </div>
   );
 }
